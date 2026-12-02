@@ -1,6 +1,6 @@
-1cd05059fd857fd0c30717b9f36af4fb *DESCRIPTION
+a900e9cd6212ca68a3d88584ede1289c *DESCRIPTION
 dff3ef99ccafa8a528cea8092d5104e9 *NAMESPACE
-27cbee5cddac869b7c918bc76b752750 *NEWS.md
+37620828db8efa2d7917343cf29b0984 *NEWS.md
 99aa60a4f4d8d9c4ca8228d5c397b1da *R/Checks.R
 948e78ac4e49d8bfaad6ab074f1bbdd1 *R/PAGFL-package.R
 395ad6df8d0e637d8de115c5988848df *R/RcppExports.R
@@ -30,7 +30,7 @@ d4127e0bb12b80e119d7e8051c277624 *man/sim_DGP.Rd
 1e2941db20e75927bf6e7e5e993f5a31 *man/sim_tv_DGP.Rd
 1df5ab7bfdc300eb77caad9221dbd84a *src/Makevars
 4ef873b672989e56cbaaf2ba66bca093 *src/Makevars.win
-431fe8d80076a3f0065b0e9acbd72945 *src/PAGFL-package.cpp
+b7e7639dd5674df7ecc258c27a5a5193 *src/PAGFL-package.cpp
 8f246f43cf083a94c4ebb4b984eb2c86 *src/RcppExports.cpp
 f6d370cffc63a7a393927e523aaf6d87 *tests/testthat.R
 1b7439845f2735ae554fe6f7902c01ac *tests/testthat/_snaps/global_coef.md
@@ -55,4 +55,4 @@ f5c1456ab2c281beb71c12d389afdc73 *tests/testthat/test-inputs.R
 350b417048c7b0b0337ee24c6019e4db *tests/testthat/test-pagfl_results.R
 b4bb906d1e23f37894ac6e58ace5b729 *tests/testthat/test-sim.R
 9f76d848fa5a7bb2e0e34f924aa92758 *tests/testthat/test-smooth_penalty.R
-2232c477fcf3599485a96202d7d1a9ed *tests/testthat/test-speedups.R
+e0a0f76e0d852a46286e26a3cd45cbff *tests/testthat/test-speedups.R

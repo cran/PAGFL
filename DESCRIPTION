@@ -1,7 +1,7 @@
 Package: PAGFL
 Title: Joint Estimation of Latent Groups and Group-Specific
         Coefficients in (Time-Varying) Panel Data Models
-Version: 1.2.0
+Version: 1.2.1
 Authors@R: c(
     person("Paul", "Haimerl", email = "paul.haimerl@econ.au.dk", role = c("aut","cre"), comment = c(ORCID = "0000-0003-3198-8317")),
     person("Stephan", "Smeekes", email = "s.smeekes@maastrichtuniversity.nl", role = "ctb", comment = c(ORCID = "0000-0002-0157-639X")),
@@ -23,11 +23,11 @@ Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-12-01 12:27:53 UTC; au772358
+Packaged: 2026-12-01 18:59:04 UTC; au772358
 Author: Paul Haimerl [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-3198-8317>),
   Stephan Smeekes [ctb] (ORCID: <https://orcid.org/0000-0002-0157-639X>),
   Ines Wilms [ctb] (ORCID: <https://orcid.org/0000-0003-3269-4601>),
   Ali Mehrabani [ctb] (ORCID: <https://orcid.org/0000-0002-1848-5582>)
 Repository: CRAN
-Date/Publication: 2026-12-01 12:50:01 UTC
+Date/Publication: 2026-12-02 09:20:12 UTC
